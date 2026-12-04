@@ -75,7 +75,7 @@ classDiagram
 
 ## Como executar
 
-Requer Python 3.10 ou mais recente.
+Requer Python 3.
 
 ```bash
 git clone https://github.com/RaphaLima38/hotel-reservas2.git
