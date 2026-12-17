@@ -1,8 +1,26 @@
-# Hotel Reservas
+# 🏨 Hotel Reservas
 
-Sistema de reservas de hotel em Python, feito no terminal, para praticar **programação orientada a objetos**: herança, encapsulamento, composição e listas como estrutura de dados. Entrega do projeto 03.
+[![Testes](https://github.com/RaphaLima38/hotel-reservas2/actions/workflows/testes.yml/badge.svg)](https://github.com/RaphaLima38/hotel-reservas2/actions/workflows/testes.yml)
+![Python](https://img.shields.io/badge/Python-3-1F1A15?style=flat-square&logo=python&logoColor=F5A524)
+![POO](https://img.shields.io/badge/POO-heran%C3%A7a%20%C2%B7%20encapsulamento%20%C2%B7%20composi%C3%A7%C3%A3o-1F1A15?style=flat-square)
+![Dependências](https://img.shields.io/badge/depend%C3%AAncias-s%C3%B3%20biblioteca%20padr%C3%A3o-1F1A15?style=flat-square)
 
-O código está no arquivo [`Raphael_lima_projeto03.zip`](Raphael_lima_projeto03.zip), no formato em que foi entregue.
+Sistema de reservas de hotel em Python, no terminal, feito para praticar **programação orientada a objetos**: herança, encapsulamento, composição e listas como estrutura de dados. Projeto 03 da disciplina de POO (CEUB).
+
+## Demonstração
+
+```text
+Opção> 1   Número do quarto: 101   Tipo do quarto: Luxo
+Quarto 101 criado.
+Opção> 2   ID do hóspede: 1   Nome: Ana Souza   Email: ana@email.com
+Hóspede Ana Souza cadastrado.
+Opção> 3   ID do hóspede: 1   Número do quarto: 101
+Reserva feita: Ana Souza → Quarto 101
+Opção> 3   ID do hóspede: 2   Número do quarto: 101
+Erro ao reservar: Conflito: quarto ocupado
+Opção> 5
+Ana Souza → Quarto 101
+```
 
 ## O que o sistema faz
 
@@ -75,35 +93,30 @@ classDiagram
 
 ## Como executar
 
-Requer Python 3.
+Só precisa de Python 3, sem bibliotecas externas.
 
 ```bash
 git clone https://github.com/RaphaLima38/hotel-reservas2.git
 cd hotel-reservas2
-# extraia Raphael_lima_projeto03.zip e entre na pasta do projeto
-cd hotel-reservas
-python -m venv .venv
-.venv\Scripts\activate        # Windows (no Linux/macOS: source .venv/bin/activate)
-pip install -r requirements.txt
 python main.py
 ```
 
 ## Testes
 
-Os testes ficam em `tests/` e usam pytest:
+Os testes usam pytest e rodam automaticamente no GitHub Actions a cada push.
 
 ```bash
-pip install pytest
-pytest
+pip install -r requirements.txt
+pytest -v
 ```
 
-## Estrutura do projeto (dentro do .zip)
+## Estrutura do projeto
 
 ```text
-hotel-reservas/
+hotel-reservas2/
 ├── main.py            Menu no terminal e fluxo do sistema
 ├── models.py          Classes Pessoa, Hospede, Funcionario, Quarto, Reserva e Hotel
-├── requirements.txt
+├── requirements.txt   pytest (só para os testes)
 └── tests/
     ├── conftest.py
     └── test_models.py
